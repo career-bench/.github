@@ -23,4 +23,4 @@
 
 두 레포는 비공개입니다. 위 공개 도구는 데모와 코드에서 둘러볼 수 있습니다.
 
-[개인 GitHub의 CareerBench 바로가기](https://github.com/henu-1004/career-bench) · [만든 사람](https://github.com/henu-1004)
+[개인 GitHub의 CareerBench 바로가기](https://github.com/henu-1004/career-bench) · [만든 사람](https://github.com/henu-1004) · [예상 아키텍처 · 2026.12.30 초안](https://github.com/henu-1004/career-bench/blob/main/docs/architecture-2026-12-30.md)
