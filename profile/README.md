@@ -14,4 +14,13 @@ Java/Spring 백엔드 취업을 준비하며 제 기준과 사용 흐름에 맞�
 
 잡보드는 **지원 후보를 고르는 개인 큐레이션 보드**이고, 공개 공고 검색은 **별도 파이프라인으로 모은 공고를 탐색하는 도구**입니다. 두 화면 모두 공고 카드의 기술 태그에서 스터디덱으로 연결됩니다. 예를 들어 [Java와 Spring Boot 관련 항목](https://career-bench.github.io/study-deck/?skills=java,spring-boot)을 골라 볼 수 있습니다.
 
+## 비공개로 개발 중인 도구
+
+| 레포 | 하는 일 |
+| --- | --- |
+| **Job Collector** (`job-collector`) | 개인 잡보드에 올릴 공고를 수집하고, 중복과 마감을 확인해 게시하는 운영 도구입니다. |
+| **자소서랍** (`jasoseorap`) | 자기소개서와 지원 준비를 위한 도구입니다. 현재 계정과 개인 프로필 기능을 중심으로 개발 중입니다. |
+
+두 레포는 비공개입니다. 위 공개 도구는 데모와 코드에서 둘러볼 수 있습니다.
+
 [개인 GitHub의 CareerBench 바로가기](https://github.com/henu-1004/career-bench) · [만든 사람](https://github.com/henu-1004)
