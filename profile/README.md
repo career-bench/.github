@@ -14,6 +14,26 @@
 
 잡보드는 **지원 후보를 고르는 개인 큐레이션 보드**이고, 공개 공고 검색은 **별도 파이프라인으로 모은 공고를 탐색하는 도구**입니다. 두 화면 모두 공고 카드의 기술 태그에서 스터디덱으로 연결됩니다. 예를 들어 [Java와 Spring Boot 관련 항목](https://career-bench.github.io/study-deck/?skills=java,spring-boot)을 골라 볼 수 있습니다.
 
+## 예상 아키텍처 · 2026.12.30 초안
+
+실선은 현재 연결이고, 점선은 앞으로 검토할 연결입니다.
+
+```mermaid
+flowchart LR
+    PersonalCollector["개인 잡 수집기 · 비공개"]
+    Board["잡보드<br/>Java/Spring 신입 공고 큐레이션"]
+    PublicCollector["공개 수집기<br/>공개 공고 수집·정리"]
+    PublicSearch["공개 공고 검색<br/>검색과 원문 확인"]
+    Study["스터디덱<br/>기술·코테·CS 학습"]
+    Apply["자소서랍 · 비공개<br/>지원서 준비"]
+
+    PersonalCollector -->|"잡보드용 공고 게시"| Board
+    PublicCollector -->|"별도로 수집한 공고"| PublicSearch
+    Board -->|"공고의 기술 태그"| Study
+    PublicSearch -->|"공고의 기술 태그"| Study
+    Board -.->|"관심 공고를 지원 준비에 참고"| Apply
+```
+
 ## 비공개 도구
 
 | 레포 | 하는 일 |
@@ -23,4 +43,4 @@
 
 두 레포는 비공개입니다. 위 공개 도구는 데모와 코드에서 둘러볼 수 있습니다.
 
-[개인 GitHub의 CareerBench 바로가기](https://github.com/henu-1004/career-bench) · [만든 사람](https://github.com/henu-1004) · [예상 아키텍처 · 2026.12.30 초안](https://github.com/henu-1004/career-bench/blob/main/docs/architecture-2026-12-30.md)
+[개인 GitHub의 CareerBench 바로가기](https://github.com/henu-1004/career-bench) · [만든 사람](https://github.com/henu-1004)
