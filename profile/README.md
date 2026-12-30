@@ -1,0 +1,17 @@
+# CareerBench
+
+**공고를 찾고, 필요한 기술을 익히고, 지원을 준비하는 취준 작업대.**
+
+Java/Spring 백엔드 취업을 준비하며 만든 도구들을 모았습니다. 오늘 볼 공고부터 확인하고 싶다면 [잡보드](https://career-bench.github.io/job-board/)에서 시작하세요.
+
+| 도구 | 여기서 할 수 있는 일 | 바로가기 |
+| --- | --- | --- |
+| **잡보드** | Java/Spring 신입 공고를 추천 등급과 마감일로 살펴보고, 관심·지원 상태를 기록합니다. | [잡보드 열기](https://career-bench.github.io/job-board/) · [코드](https://github.com/career-bench/job-board) |
+| **공개 공고 검색** | 기업 공개 채용 페이지 등에서 따로 수집한 개발 공고를 검색하고, 채용 원문을 확인합니다. | [공개 공고 검색](https://career-bench.github.io/job-collector-public/) · [수집 코드](https://github.com/career-bench/job-collector-public) |
+| **스터디덱** | Java, SQL, 코딩 테스트, CS 면접을 연습합니다. 공고에서 본 기술부터 골라 공부할 수 있습니다. | [스터디덱 열기](https://career-bench.github.io/study-deck/) · [코드](https://github.com/career-bench/study-deck) |
+
+### 공고에서 공부로
+
+잡보드는 **지원 후보를 고르는 개인 큐레이션 보드**이고, 공개 공고 검색은 **별도 파이프라인으로 모은 공고를 탐색하는 도구**입니다. 두 화면 모두 공고 카드의 기술 태그에서 스터디덱으로 연결됩니다. 예를 들어 [Java와 Spring Boot 관련 항목](https://career-bench.github.io/study-deck/?skills=java,spring-boot)을 골라 볼 수 있습니다.
+
+[개인 GitHub의 CareerBench 바로가기](https://github.com/henu-1004/career-bench) · [만든 사람](https://github.com/henu-1004)
